@@ -5,6 +5,7 @@
 En esta practica vamos a realizar un sistema basado en un microcontrolador que se desarrollara con el compilador XC8, este sistema nos permitirá instrumentar una bocina o audífonos para reproducir al menos 3 melodías. En este caso utilizaremos:
 * Protoboard
 * ATmega 328p
+* Potenciometro
 * Push Button
 * Bocina
 
@@ -26,9 +27,9 @@ Las frecuencias de las notas principales que utilizaremos se muestran en la sigu
 Donde la nota C4 será nuestra referencia (263.63Hz) para la creación de las notas.
 
 Las canciones que escogimos para reproducir son las siguientes:
-1. 
-2.
-3.
+1. El tema de star wars.
+2. La marcha imperial de star wars.
+3. La pantera rosa.
 
 ## Esquemático de conexiones de AVR en Arduino UNO
 ![image](https://user-images.githubusercontent.com/99905630/155586695-a47be783-c3dd-45a1-82a0-439ecc0c0e7e.png)
@@ -36,11 +37,13 @@ Las canciones que escogimos para reproducir son las siguientes:
 ## Esquemático de conexiones en físico
 
 ### Preguntas y resultado
-2. ¿Cuantos timer hicieron falta para una buena reproducción de la melodía?
+2. ¿Cuántos timer hicieron falta para una buena reproducción de la melodía?
 
+Prácticamente utilizamos 1 por cada nota que se quería tocar para seguir con la secuencia de la canción que se quería reproducir. Hicimos una llamada a la interrupción por cada nota con su respectivo delay para darle duración a la nota como si se estuviera tocando en un piano.
 
 3. Menciona algún otro problema presentado y la forma de solucionarlo
 
+El principal problema que se presenta es que las canciones no se escuchan del todo afinadas ya que los periodos que se utilizaron en algunos casos contaban con punto decimal, y nosotros redondeamos la cifra por lo que la canción no se escucha muy afinada y en ocasiones casi no se percibe que hay un cambio de nota.
 
 ### Video
 
