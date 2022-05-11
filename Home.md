@@ -35,6 +35,10 @@ Las canciones que escogimos para reproducir son las siguientes:
 ![image](https://user-images.githubusercontent.com/99905630/155586695-a47be783-c3dd-45a1-82a0-439ecc0c0e7e.png)
 
 ## Esquemático de conexiones en físico
+![photo_2022-05-10_19-44-03](https://user-images.githubusercontent.com/99905630/167747267-83d62b15-c38e-4368-aaf9-f32fa161ea5b.jpg)
+![photo_2022-05-10_19-44-07](https://user-images.githubusercontent.com/99905630/167747269-4c5dbe4e-06aa-4548-bad7-db43da7b1b4a.jpg)
+![photo_2022-05-10_19-43-58](https://user-images.githubusercontent.com/99905630/167747270-ba5c3ce4-017b-4098-b7eb-94e15e843b07.jpg)
+
 
 ### Preguntas y resultado
 2. ¿Cuántos timer hicieron falta para una buena reproducción de la melodía?
@@ -47,4 +51,4 @@ El principal problema que se presenta es que las canciones no se escuchan del to
 
 ### Video
 
-
+https://youtu.be/eVmyrHAZ6SY 
